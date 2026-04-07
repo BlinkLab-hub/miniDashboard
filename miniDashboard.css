@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: lightgrey;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+}
+header a{
+    text-decoration: none;
+    color: white;
+    display: inline-block;
+    padding: 10px;
+}
+aside article a{
+    text-decoration: none;
+    color: black;
+    border: 1px solid darkcyan;
+    display: block;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+main article{
+    border: 1px solid darkcyan;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
